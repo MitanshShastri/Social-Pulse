@@ -23,6 +23,23 @@ streamlit run app.py
 - **About** — this project's tech stack, pipeline design, and an honest account of its
   limitations.
 
+## Dashboard Preview
+
+### Overview
+![Social Pulse Overview](screenshots/Overviw.png)
+
+### Insights
+![Social Pulse Insights](screenshots/Insights.png)
+
+### ML
+![Social Pulse ML](screenshots/ML.png)
+
+### Prediction
+![Social Pulse Prediction](screenshots/Prediction.png)
+
+### Table
+![Social Pulse Metric](screenshots/table.png)
+
 ## How It's Built
 
 **Data pipeline**
