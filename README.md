@@ -26,19 +26,19 @@ streamlit run app.py
 ## Dashboard Preview
 
 ### Overview
-![Social Pulse Overview](screenshots/Overviw.png)
+![Social Pulse Overview](/dashboard/screenshots/Overviw.png)
 
 ### Insights
-![Social Pulse Insights](screenshots/Insights.png)
+![Social Pulse Insights](/dashboard/screenshots/Insights.png)
 
 ### ML
-![Social Pulse ML](screenshots/ML.png)
+![Social Pulse ML](/dashboard/screenshots/ML.png)
 
 ### Prediction
-![Social Pulse Prediction](screenshots/Prediction.png)
+![Social Pulse Prediction](/dashboard/screenshots/Prediction.png)
 
 ### Table
-![Social Pulse Metric](screenshots/table.png)
+![Social Pulse Metric](/dashboard/screenshots/table.png)
 
 ## How It's Built
 
